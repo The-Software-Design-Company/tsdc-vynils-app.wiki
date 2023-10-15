@@ -1,4 +1,4 @@
-# Información del equipo de desarrollo
+# Información equipo 9
 
 ## Miembros
 
