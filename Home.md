@@ -1,14 +1,4 @@
-# Información equipo 9
-
-## Miembros
-
-| Nombre                  | Correo                      |  Usuario github | Slack          | Rol Scrum        |
-| ------------------------| ----------------------------|-----------------|-----------|------------------|
-|Fabio Castagnola Valencia|f.castagnola@uniandes.edu.co |[https://github.com/fcastagnola92](https://github.com/fcastagnola92)                 |[Slack](https://uniandes-miso.slack.com/archives/D04NA9GGHH6)           |Developer         |
-|Miguel Angel Vega|m.vegar@uniandes.edu.co|[https://github.com/mvegaruniandes](https://github.com/mvegaruniandes)             |[Slack](https://uniandes-miso.slack.com/archives/D04MLLE8FU2)              |Scrum Master            |
-|Miguel Angel Tovar|ma.tovarb12@uniandes.edu.co|[https://github.com/mttm774](https://github.com/mttm774)        |[Slack](https://uniandes-miso.slack.com/archives/D054CKW8GG4)                   |Representante del Product Owner      |
-|Pedro Capriles |p.caprilespe@uniandes.edu.co|[https://github.com/zearkiatos](https://github.com/zearkiatos)    |[Slack](https://uniandes-miso.slack.com/archives/D04BZGUDCE9)   |Developer          |
-
+# Proyecto Vinilos
 
 ## Contexto del problema
 
@@ -28,7 +18,25 @@ Del artista (que puede ser un músico o una banda) se requiere información como
 
 También es importante conocer los premios que ha recibido el artista y la organización que otorga los premios.
 
-## Historias de Usuario
+## Equipo de trabajo.
+
+### Miembros
+
+| Nombre                  | Correo                      |  Usuario github | Slack          | Rol Scrum        |
+| ------------------------| ----------------------------|-----------------|-----------|------------------|
+|Fabio Castagnola Valencia|f.castagnola@uniandes.edu.co |[https://github.com/fcastagnola92](https://github.com/fcastagnola92)                 |[Slack](https://uniandes-miso.slack.com/archives/D04NA9GGHH6)           |Developer         |
+|Miguel Angel Vega|m.vegar@uniandes.edu.co|[https://github.com/mvegaruniandes](https://github.com/mvegaruniandes)             |[Slack](https://uniandes-miso.slack.com/archives/D04MLLE8FU2)              |Scrum Master            |
+|Miguel Angel Tovar|ma.tovarb12@uniandes.edu.co|[https://github.com/mttm774](https://github.com/mttm774)        |[Slack](https://uniandes-miso.slack.com/archives/D054CKW8GG4)                   |Representante del Product Owner      |
+|Pedro Capriles |p.caprilespe@uniandes.edu.co|[https://github.com/zearkiatos](https://github.com/zearkiatos)    |[Slack](https://uniandes-miso.slack.com/archives/D04BZGUDCE9)   |Developer          |
+
+
+### Acuerdos del equipo y reglas de trabajo
+[Acuerdos de Equipo.pdf](https://github.com/The-Software-Design-Company/tsdc-vynils-app/files/12910685/Acuerdos.de.Equipo.pdf)
+
+
+## Requerimientos
+
+### Historias de Usuario
 
 |Id| Nombre| Resumen|Puntos de historia|UX/UI|
 |--|-------|--------|------------------|-----|
@@ -41,10 +49,10 @@ También es importante conocer los premios que ha recibido el artista y la organ
 |[HU07](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/HU07-Crear-un-álbum)|Crear un álbum|**COMO** coleccionista<br /> **QUIERO** agregar un álbum al listado<br /> **PARA** que haga parte del catalogo| | |
 |HU08|Asociar tracks con un álbum|**COMO** coleccionista<br /> **QUIERO** agregar tracks a un álbum<br /> **PARA** actualizar el catálogo| | |
 
-## Acuerdos de equipo y reuniones
 
-### Acuerdos del equipo y reglas de trabajo
-[Acuerdos de Equipo.pdf](https://github.com/The-Software-Design-Company/tsdc-vynils-app/files/12910685/Acuerdos.de.Equipo.pdf)
+
+
+## Seguimiento
 
 ### Reuniones
 |Iteración|Fecha reunión|Enlace reunión |
