@@ -51,6 +51,7 @@ También es importante conocer los premios que ha recibido el artista y la organ
 |HU08|Asociar tracks con un álbum|**COMO** coleccionista<br /> **QUIERO** agregar tracks a un álbum<br /> **PARA** actualizar el catálogo| | |
 
 
+## Planificación
 
 
 ## Seguimiento
