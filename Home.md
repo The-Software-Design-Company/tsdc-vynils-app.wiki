@@ -36,7 +36,7 @@ También es importante conocer los premios que ha recibido el artista y la organ
 
 ## Requerimientos
 
-### Historias de Usuario
+### Product Backlog
 
 |Id| Nombre| Resumen|Puntos de historia|UX/UI|
 |--|-------|--------|------------------|-----|
