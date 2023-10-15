@@ -12,7 +12,7 @@ Como usuario visitante quiero navegar el catálogo de los álbumes para escoger 
 
 1. Al ingresar a la aplicación se muestra la página de catálogo de álbumes
 2. La página tiene el título de bienvenida "Hola"
-3. Existe el botón "Nuevo álbum" que llevará a la historia 7 Crear álbum #3 
+3. Existe el botón "Nuevo álbum" que llevará a la historia 7 Crear álbum  
 4. Se muestra un listado de álbumes catalogados como top por el usuario se muestra en carrusel, tres álbumes a la vez y se puede hacer scroll horizontal
 5. De la misma manera se muestra un listado de álbumes catalogados como recomendados en un carrusel se muestran tres álbumes a la vez y se puede hacer scroll horizontal
 6. Finalmente se muestra un listado de álbumes total sin ningún filtro en un carrusel, se muestran tres álbumes a la vez y se puede hacer scroll horizontal.
