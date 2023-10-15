@@ -60,8 +60,9 @@ También es importante conocer los premios que ha recibido el artista y la organ
 ### Definición de Riesgos
 
 
-## Arquitectura
+### Arquitectura
 
+[Vistas de arquitectura](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Arquitectura)
 
 ## Seguimiento
 
