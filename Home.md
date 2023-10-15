@@ -30,14 +30,14 @@ También es importante conocer los premios que ha recibido el artista y la organ
 
 ## Historias de Usuario
 
-|Id| Nombre| Resumen|
-|--|-------|--------|
-|HU01|Consultar catálogo de álbumes|Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan|
-|HU02|Consultar la información detallada de un álbum|Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él|
-|HU03|Consultar el listado de artistas|Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan|
-|HU04|Consultar la información detallada de un artista|Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él|
-|HU05|Consultar listado de coleccionistas|Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese|
-|HUO6|Consultar la información detallada de coleccionista|Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales|
-|HU07|Crear un álbum|Como coleccionista quiero agregar un álbum al listado para que haga parte del catalogo|
-|HU08|Asociar tracks con un álbum|Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo|
+|Id| Nombre| Resumen|Puntos de historia|UX/UI|
+|--|-------|--------|------------------|-----|
+|HU01|Consultar catálogo de álbumes|**COMO** usuario visitante <br /> **QUIERO** navegar el catálogo de los álbumes <br />**PARA** escoger los que más me interesan| | |
+|HU02|Consultar la información detallada de un álbum|Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él| | |
+|HU03|Consultar el listado de artistas|Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan| | |
+|HU04|Consultar la información detallada de un artista|Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él| | |
+|HU05|Consultar listado de coleccionistas|Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese| | |
+|HUO6|Consultar la información detallada de coleccionista|Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales| | |
+|HU07|Crear un álbum|Como coleccionista quiero agregar un álbum al listado para que haga parte del catalogo| | |
+|HU08|Asociar tracks con un álbum|Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo| | |
 
