@@ -38,4 +38,6 @@ También es importante conocer los premios que ha recibido el artista y la organ
 |HU04|Consultar la información detallada de un artista|Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él|
 |HU05|Consultar listado de coleccionistas|Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese|
 |HUO6|Consultar la información detallada de coleccionista|Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales|
+|HU07|Crear un álbum|Como coleccionista quiero agregar un álbum al listado para que haga parte del catalogo|
+|HU08|Asociar tracks con un álbum|Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo|
 
