@@ -42,12 +42,13 @@ También es importante conocer los premios que ha recibido el artista y la organ
 |HU08|Asociar tracks con un álbum|**COMO** coleccionista<br /> **QUIERO** agregar tracks a un álbum<br /> **PARA** actualizar el catálogo| | |
 
 ## Acuerdos de equipo y reuniones
-### Reuniones
-|Iteración|Fecha reunión|Enlace reunión |
-|---------|-------------|---------------|
-|Inceptión|15/10/2023   |               |
 
 ### Acuerdos del equipo
 [Acuerdos de Equipo.pdf](https://github.com/The-Software-Design-Company/tsdc-vynils-app/files/12910685/Acuerdos.de.Equipo.pdf)
+
+### Reuniones
+|Iteración|Fecha reunión|Enlace reunión |
+|---------|-------------|---------------|
+|Inception|15/10/2023   |               |
 
 
