@@ -53,6 +53,13 @@ También es importante conocer los premios que ha recibido el artista y la organ
 
 ## Planificación
 
+### User Story Mapping
+
+### Definición de Riesgos
+
+
+## Arquitectura
+
 
 ## Seguimiento
 
