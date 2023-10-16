@@ -64,6 +64,11 @@ También es importante conocer los premios que ha recibido el artista y la organ
 
 [Vistas de arquitectura](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Arquitectura)
 
+
+### Repositorio
+
+[Enlace al repositorio] (https://github.com/The-Software-Design-Company)
+
 ## Seguimiento
 
 ### Reuniones
