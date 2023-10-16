@@ -74,5 +74,5 @@ También es importante conocer los premios que ha recibido el artista y la organ
 ### Reuniones
 |Iteración|Fecha reunión|Enlace reunión |
 |---------|-------------|---------------|
-|Inception|15/10/2023   |               |
+|Inception|15/10/2023   |[Ver Video](https://uniandes-my.sharepoint.com/:f:/r/personal/ma_tovarb12_uniandes_edu_co/Documents/Ciclo%204/M%C3%B3viles/Semana%201/Video%20Inception%20-%20Grupo%2009?csf=1&web=1&e=et54Ov)|
 
