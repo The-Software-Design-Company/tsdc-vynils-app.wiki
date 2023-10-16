@@ -67,7 +67,7 @@ También es importante conocer los premios que ha recibido el artista y la organ
 
 ### Repositorio
 
-[Enlace al repositorio] (https://github.com/The-Software-Design-Company)
+[Enlace al repositorio](https://github.com/The-Software-Design-Company)
 
 ## Seguimiento
 
