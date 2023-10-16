@@ -48,7 +48,7 @@ También es importante conocer los premios que ha recibido el artista y la organ
 |[HU05](https://github.com/The-Software-Design-Company/tsdc-vynils-app/issues/4)|Consultar listado de coleccionistas|**COMO** usuario visitante<br /> **QUIERO** consultar el listado de coleccionistas<br /> **PARA** seleccionar el que más me interese| | |
 |[HU06](https://github.com/The-Software-Design-Company/tsdc-vynils-app/issues/5)|Consultar la información detallada de coleccionista|**COMO** usuario visitante<br /> **QUIERO** ver el detalle de un coleccionista<br /> **PARA** conocer sus gustos musicales| | |
 |[HU07](https://github.com/The-Software-Design-Company/tsdc-vynils-app/issues/3)|Crear un álbum|**COMO** coleccionista<br /> **QUIERO** agregar un álbum al listado<br /> **PARA** que haga parte del catalogo| | |
-|HU08|Asociar tracks con un álbum|**COMO** coleccionista<br /> **QUIERO** agregar tracks a un álbum<br /> **PARA** actualizar el catálogo| | |
+|[HU08](https://github.com/The-Software-Design-Company/tsdc-vynils-app/issues/10)|Asociar tracks con un álbum|**COMO** coleccionista<br /> **QUIERO** agregar tracks a un álbum<br /> **PARA** actualizar el catálogo| | |
 
 
 ## Planificación
