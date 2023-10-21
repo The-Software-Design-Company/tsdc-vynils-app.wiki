@@ -1,8 +1,6 @@
 # Proyecto Vinilos
 
-## Equipo de trabajo
-
-### Miembros
+## Miembros - Equipo de trabajo
 
 | Nombre                  | Correo                      |  Usuario github | Slack          | Rol Scrum        |
 | ------------------------| ----------------------------|-----------------|-----------|------------------|
