@@ -1,18 +1,18 @@
-### Arquitectura
+## Arquitectura
 
-## Vista de contexto
+### Vista de contexto
 
 ![image](https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/48004607/ddc732c0-bcd7-403e-ae93-b62322adf7db)
 
-## Vista de información
+### Vista de información
 
 ![image](https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/124724620/fc39844b-5209-43af-8fd5-63c0c4e3d7c3)
 
-## Vista de despliegue
+### Vista de despliegue
 
 ![Vynils_Deployment](https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/123474270/da65a2ff-e26b-4860-abbf-c87853011056)
 
-## Vista de funcional
+### Vista de funcional
 
 ![functional-diagram-inception](https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/10298615/0c53b9c2-b092-404f-b1e8-1a8d2b6334d4)
 
