@@ -12,11 +12,7 @@
 |Pedro Capriles |p.caprilespe@uniandes.edu.co|[https://github.com/zearkiatos](https://github.com/zearkiatos)    |[Slack](https://uniandes-miso.slack.com/archives/D04BZGUDCE9)   |Developer          |
 
 
-## Planificación
 
-### User Story Mapping
-
-![Móviles - StoryMap](https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/123474270/c6eb6dc9-4c7e-4934-8316-fb3a430ee3ad)
 
 ### Definición de Riesgos
 
