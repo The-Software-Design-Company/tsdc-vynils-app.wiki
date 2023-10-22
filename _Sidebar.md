@@ -11,6 +11,7 @@
 * ## Retrospectiva (Video)
 * ## Retrospectiva (Miro)
 * ## [Definición de riesgos](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Definici%C3%B3n-de-Riesgos)
+* ## [Repositorio](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Repositorio)
 
 # 2. Sprint 1
 * ## [Arquitectura](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Arquitectura)
