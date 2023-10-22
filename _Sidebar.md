@@ -1,4 +1,5 @@
 # 1. Inception
+* ## [Contexto del problema](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Contexto-del-Problema)
 * ## [Conformación del equipo](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki)
 * ## [Flujo de trabajo](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Flujo-de-trabajo)
 * ## [Product Backlog](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Requerimientos)
