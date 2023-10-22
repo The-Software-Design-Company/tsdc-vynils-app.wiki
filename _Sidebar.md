@@ -4,7 +4,7 @@
 * ## Backlog
 * ## [Contrato](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Acuerdos-de-equipo)
 * ## Wireframes
-* ## Reuniones
+* ## [Reuniones](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Reuniones)
 * ## Retrospectiva (Video)
 * ## Retrospectiva (Miro)
 
