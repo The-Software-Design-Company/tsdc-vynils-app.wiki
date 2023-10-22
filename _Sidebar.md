@@ -6,7 +6,7 @@
   * ### [User Story Map](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Planificaci%C3%B3n)
   * ### [Estimación](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Estimaci%C3%B3n)
 * ## [Contrato](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Acuerdos-de-equipo)
-* ## Wireframes
+* ## [Mockups (Figma)](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Mockups)
 * ## [Reuniones](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Reuniones)
 * ## Retrospectiva (Video)
 * ## Retrospectiva (Miro)
