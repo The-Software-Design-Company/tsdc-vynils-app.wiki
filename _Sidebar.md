@@ -9,5 +9,5 @@
 * ## Retrospectiva (Miro)
 
 # 2. Sprint 1
-* ## Arquitectura
+* ## [Arquitectura](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Arquitectura)
 * ## Estrategia de pruebas
