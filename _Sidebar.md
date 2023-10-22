@@ -2,7 +2,7 @@
 * ## [Conformación del equipo](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki)
 * ## Flujo de trabajo
 * ## Backlog
-* ## Contrato
+* ## [Contrato](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Acuerdos-de-equipo)
 * ## Wireframes
 * ## Reuniones
 * ## Retrospectiva (Video)
