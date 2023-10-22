@@ -1,3 +1,3 @@
 ## Implementación de Mockups
 
-A continuación podrás encontrar los Mockups generados para las historias de usuario planeadas para su desarrollo: [Click aquí](https://www.figma.com/file/Vz1CK3knWFQATy2gyC2LuP/Vinilos?type=design&node-id=0-1&mode=design&t=OQqxs5OUMlINQSvW-0)
+A continuación podrás encontrar los Mockups generados para las historias de usuario planeadas para su desarrollo: [Click aquí](https://www.figma.com/community/file/1297963122415561375)
