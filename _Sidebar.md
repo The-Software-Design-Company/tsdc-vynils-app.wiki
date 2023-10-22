@@ -18,5 +18,5 @@
 * ## Estrategia de pruebas
 
 # 3. Sprint 2
-* ## [Arquitectura](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Arquitectura)
+* ## [Arquitectura]()
 * ## Estrategia de pruebas
