@@ -1,7 +1,7 @@
 # 1. Inception
 * ## [Conformación del equipo](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki)
 * ## [Flujo de trabajo](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Flujo-de-trabajo)
-* ## [Backlog](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Planificaci%C3%B3n)
+* ## [Product Backlog](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Requerimientos)
   * ### [User Story Map](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Planificaci%C3%B3n#user-story-mapping)
   * ### [Estimación](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Estimaci%C3%B3n)
 * ## [Contrato](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Acuerdos-de-equipo)
