@@ -1,5 +1,5 @@
 # 1. Inception
-* ## [Conformación del equipo](https://github.com/The-Software-Design-Company/tsdc-vynils-app)
+* ## [Conformación del equipo](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki)
 * ## Flujo de trabajo
 * ## Backlog
 * ## Contrato
