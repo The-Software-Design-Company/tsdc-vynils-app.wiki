@@ -9,6 +9,7 @@
 * ## [Reuniones](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Reuniones)
 * ## [Contexto del problema](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Contexto-del-Problema)
 * ## [Repositorio](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Repositorio)
+* ## [Proyecto](https://github.com/orgs/The-Software-Design-Company/projects/2)
 * ## Retrospectiva (Video)
 * ## Retrospectiva (Miro)
 
