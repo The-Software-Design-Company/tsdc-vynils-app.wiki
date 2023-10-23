@@ -8,7 +8,6 @@
 * ## [Mockups (Figma)](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Mockups)
 * ## [Reuniones](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Reuniones)
 * ## [Contexto del problema](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Contexto-del-Problema)
-* ## [Definición de riesgos](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Definici%C3%B3n-de-Riesgos)
 * ## [Repositorio](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Repositorio)
 * ## Retrospectiva (Video)
 * ## Retrospectiva (Miro)
