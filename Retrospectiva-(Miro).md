@@ -1,0 +1,1 @@
+En el siguiente enlace podrás encontrar la retrospectiva de estrella de mar del Inception generado por el equipo con sus respectivos acuerdos: [Retrospectiva (Miro)](https://miro.com/welcomeonboard/UzQ5T2hoRlBVVXYwSFJtbVlVWWd2M2M0aEtWV2hvT0hOdVQ2Tll1bk5jZVVMN1p5OFNXV3FRd3EzaThUSEFGWXwzNDU4NzY0NTQ0MTcyMDU1NjU3fDI=?share_link_id=702142927968).
