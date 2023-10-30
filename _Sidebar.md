@@ -15,6 +15,7 @@
 ***
 
 # 2. Sprint 1
+* ## [Avances](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Sprint-1)
 * ## [Arquitectura](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Arquitectura)
 * ## Estrategia de pruebas
 * ## [Reunión Sprint 1](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Reuni%C3%B3n-%E2%80%90-Sprint-1)
