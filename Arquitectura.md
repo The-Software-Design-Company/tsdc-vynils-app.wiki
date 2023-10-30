@@ -14,3 +14,6 @@
 
 ![functional-diagram-inception](https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/10298615/0c53b9c2-b092-404f-b1e8-1a8d2b6334d4)
 
+![tsdc-vynils-component-diagram-sprint1](https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/10298615/c728de6b-4484-4819-9946-522be8c6d236)
+
+
