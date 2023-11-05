@@ -19,7 +19,8 @@
 
 
 ### Modelo de clases
-![Class Diagram Vinilos](https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/48004607/32bef882-3304-4b6b-8b19-df2c5654e8fe)
+
+![Class Diagram Vinilos](https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/48004607/52e28a56-2b72-4201-ae5d-2c4f19451a9d)
 
 ### Modelo de paquetes
 
