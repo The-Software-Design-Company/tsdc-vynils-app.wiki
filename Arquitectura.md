@@ -14,7 +14,8 @@
 
 ![functional-diagram-inception](https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/10298615/0c53b9c2-b092-404f-b1e8-1a8d2b6334d4)
 
-![tsdc-vynils-component-diagram-sprint1 vpd](https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/10298615/caaf1a2a-e1bf-4138-962b-998b9d7d85f2)
+
+![tsdc-vynils-component-diagram-sprint1 vpd (1)](https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/48004607/5d361b28-b49e-4ba6-b2f3-43a86344f75d)
 
 
 ### Modelo de clases
