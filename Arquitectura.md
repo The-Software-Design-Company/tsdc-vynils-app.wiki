@@ -17,7 +17,8 @@
 ![tsdc-vynils-component-diagram-sprint1 vpd](https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/10298615/caaf1a2a-e1bf-4138-962b-998b9d7d85f2)
 
 
-### Diagrama de clases
+### Modelo de clases
+![Class Diagram Vinilos](https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/48004607/32bef882-3304-4b6b-8b19-df2c5654e8fe)
 
-### Diagrama de paquetes
+### Modelo de paquetes
 
