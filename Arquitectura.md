@@ -22,3 +22,4 @@
 
 ### Modelo de paquetes
 
+![Diagramma de paquete drawio](https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/124724620/ce1f76ff-6837-4f2e-b5b4-101911ed63e5)
