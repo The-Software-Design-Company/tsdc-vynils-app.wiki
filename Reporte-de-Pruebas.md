@@ -1,1 +1,3 @@
 En el siguiente documento se encuentra el informe del reporte de pruebas automatizadas y manuales: [Clic aquí](https://uniandes-my.sharepoint.com/:x:/g/personal/ma_tovarb12_uniandes_edu_co/EZU8XLcFseBGsrBCJOYL-jYBLg551OoEKav9uou2T4HXng?e=NRWBZU)
+
+**Importante:** Algunos videos se ven borrosos por la configuración de One Drive, sin embargo solicitamos desde la barra de tareas -> Opciones de Reproducción y aumentar la calidad a 1080p. 
