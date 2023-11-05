@@ -1,1 +1,0 @@
-[ESTRATEGIA DE PRUEBAS VINILOS APP](https://uniandes-my.sharepoint.com/:b:/g/personal/ma_tovarb12_uniandes_edu_co/Ed8RhUCgkrxLincpevQHRf4BkRFNrLWOmHeK75ZqLBCmZA?email=j.castanov%40uniandes.edu.co&e=BjGc8r)
