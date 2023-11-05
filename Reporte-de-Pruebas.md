@@ -1,1 +1,1 @@
-En el siguiente documento se encuentra el informe del reporte de pruebas automatizadas y manuales: [Clic aquí](https://uniandes-my.sharepoint.com/:x:/r/personal/ma_tovarb12_uniandes_edu_co/Documents/Ciclo%204/M%C3%B3viles/Semana%204/Resultado%20de%20pruebas.xlsx?d=wb75c3c95b10546e0b2b04224e60bfa36&csf=1&web=1&e=EKKsyU)
+En el siguiente documento se encuentra el informe del reporte de pruebas automatizadas y manuales: [Clic aquí](https://uniandes-my.sharepoint.com/:x:/g/personal/ma_tovarb12_uniandes_edu_co/EZU8XLcFseBGsrBCJOYL-jYBLg551OoEKav9uou2T4HXng?e=NRWBZU)
