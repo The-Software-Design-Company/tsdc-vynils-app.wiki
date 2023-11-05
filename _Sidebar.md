@@ -18,7 +18,7 @@
 * ## [Avances](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Sprint-1)
 * ## [Arquitectura](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Arquitectura)
 * ## [Estrategia de pruebas](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/ESTRATEGIA-DE-PRUEBAS)
-* ## [Reunión Sprint 1](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Reuni%C3%B3n-%E2%80%90-Sprint-1)
+* ## [Reuniones Sprint 1](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Reuniones-%E2%80%90-Sprint-1/_edit)
 
 ***
 
