@@ -23,5 +23,4 @@
 ![Class Diagram Vinilos](https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/48004607/52e28a56-2b72-4201-ae5d-2c4f19451a9d)
 
 ### Modelo de paquetes
-
-![Diagramma de paquete drawio](https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/124724620/ce1f76ff-6837-4f2e-b5b4-101911ed63e5)
+![Diagramma de paquete drawio](https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/124724620/67e2a6eb-6c34-4499-b191-510ae198c12f)
