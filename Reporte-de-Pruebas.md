@@ -1,0 +1,1 @@
+En el siguiente documento se encuentra el informe del reporte de pruebas automatizadas y manuales: 
