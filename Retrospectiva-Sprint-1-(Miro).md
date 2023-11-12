@@ -1,0 +1,1 @@
+En el siguiente enlace podrás evidenciar el desarrollo de la Retrospectiva y los compromisos acordados: 
