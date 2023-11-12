@@ -1,1 +1,1 @@
-En el siguiente enlace podrás evidenciar el desarrollo de la Retrospectiva y los compromisos acordados: 
+En el siguiente enlace podrás encontrar la retrospectiva de estrella de mar del Sprint 1 generado por el equipo con los respectivos acuerdos de equipo: [Retrospectiva Sprint 1 (Miro)](https://miro.com/app/board/uXjVNQwMhpY=/?share_link_id=271232778439).
