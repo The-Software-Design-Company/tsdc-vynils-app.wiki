@@ -24,5 +24,6 @@
 ***
 
 # 3. Sprint 2
+* ## [Reuniones Sprint 2](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Reuni%C3%B3n-de-Inicio-Semana-5)
 * ## [Arquitectura]()
 * ## Estrategia de pruebas
