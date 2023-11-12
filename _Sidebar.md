@@ -20,6 +20,7 @@
 * ## [Estrategia de pruebas](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/ESTRATEGIA-DE-PRUEBAS)
 * ## [Reuniones Sprint 1](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Reuniones-%E2%80%90-Sprint-1/_edit)
 * ## [Documento de Reporte de Pruebas](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Reporte-de-Pruebas)
+* ## [Retrospectiva Sprint 1](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Retrospectiva-Sprint-1-(Miro))
 
 ***
 
