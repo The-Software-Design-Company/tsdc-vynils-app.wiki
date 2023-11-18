@@ -1,4 +1,4 @@
 |Iteración|Fecha reunión|Fecha reunión|Enlace reunión |
 |---------|-------------|-------------|---------------|
 |Sprint 2|06/11/2023   |Reunión 2|[Ver Video](https://uniandes-my.sharepoint.com/:v:/r/personal/ma_tovarb12_uniandes_edu_co/Documents/Ciclo%204/M%C3%B3viles/Semana%205/Reuni%C3%B3n%20W5/Reuni%C3%B3n%20de%20Plenaci%C3%B3n%20de%20Semana%205.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=x8bx4J)|
-|Sprint 2|13/11/2023   |Reunión 3|[Ver Video](https://uniandes-my.sharepoint.com/:v:/r/personal/ma_tovarb12_uniandes_edu_co/Documents/Ciclo%204/M%C3%B3viles/Semana%205/Reuni%C3%B3n%20W5/Reuni%C3%B3n%20de%20Plenaci%C3%B3n%20de%20Semana%205.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=x8bx4J)|
+|Sprint 2|13/11/2023   |Reunión 3|[Ver Video]()|
