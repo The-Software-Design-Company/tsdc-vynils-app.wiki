@@ -30,3 +30,4 @@
 * ## [Arquitectura](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Arquitectura-%E2%80%90-Semana-6)
 * ## [Estrategia de pruebas](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Estrategia-de-pruebas-%E2%80%90-Semana-6)
 * ## [Micro-optimizaciones](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Micro%E2%80%90Optimizaciones-performance)
+* ## [Perfilamiento](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Perfilamiento-de-historias-de-usuario-Sprint-2)
