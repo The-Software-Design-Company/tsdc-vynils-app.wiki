@@ -18,22 +18,6 @@
 ![image (3)](https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/48004607/6d89fe27-a703-467c-b662-43a978454a7c)
 
 
-## Dispositivo Xiaomi mi 11 lite
-
-
-### Comportamiento Lista de Albumes
-
-
-
-### Comportamiento Artistas
-
-
-
-### Comportamiento Detalle de artista
-
-
-
-### Comportamiento Coleccionistas
 
 
 
