@@ -24,7 +24,7 @@
 
 ***
 # 3. Sprint 2
-* ## [Velocidad sprint 1]()
+* ## [Velocidad sprint 1](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Velocidad-sprint-1)
 * ## [Avances](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Sprint-2)
 * ## [Reuniones Sprint 2](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Reuni%C3%B3n-de-Inicio-Semana-5)
 * ## [Arquitectura](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Arquitectura-%E2%80%90-Semana-6)
