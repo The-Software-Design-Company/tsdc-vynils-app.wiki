@@ -28,5 +28,5 @@
 * ## [Avances](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Sprint-2)
 * ## [Reuniones Sprint 2](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Reuni%C3%B3n-de-Inicio-Semana-5)
 * ## [Arquitectura](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Arquitectura-%E2%80%90-Semana-6)
-* ## Estrategia de pruebas
+* ## [Estrategia de pruebas](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Estrategia-de-pruebas-%E2%80%90-Semana-6)
 * ## [Micro-optimizaciones](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Micro%E2%80%90Optimizaciones-performance)
