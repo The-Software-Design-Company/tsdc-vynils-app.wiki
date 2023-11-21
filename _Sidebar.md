@@ -31,3 +31,7 @@
 * ## [Estrategia de pruebas](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Estrategia-de-pruebas-%E2%80%90-Semana-6)
 * ## [Micro-optimizaciones](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Micro%E2%80%90Optimizaciones-performance)
 * ## [Perfilamiento](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Perfilamiento-de-historias-de-usuario-Sprint-2)
+
+***
+# 4. Sprint 3
+* ## [Reuniones Sprint 3](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Reuniones-%E2%80%90-Sprint-3)
