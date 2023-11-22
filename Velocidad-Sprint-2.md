@@ -1,12 +1,10 @@
 # Velocidad Sprint 2
 
-![Gráfica de velocidad](https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/10298615/34e04c39-a7eb-455e-8572-6dcc1fb57271)
+<img width="1126" alt="Gráfica de velocidad sprint 2" src="https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/10298615/e9996648-18fa-4e1a-bcf0-6777ce6b8cc5">
+
+
+
 
 ## Análisis
 
-Se evidencia que el equipo logro culminar con las dos (2) historias comprometidas para el sprint 1 logrando cumplir con todas las historias de usuarios propuestas y basado en una velocidad de 13 PHU y en el sprint 1 se comprometieron 8 PHU lo cual estaba dentro de las capacidades del equipo logrando incluso resolver bugs
-
-
-## Estimación Sprint 1
-
-Teniendo en cuenta factores como la curva de aprendizaje en kotlin, consideramos que la estimación del sprint 1 fue conservadora pero acertada, en algún momento propusimos tener más historias en la primera iteración, sin embargo, luego de un análisis acordamos en equipo implementar únicamente 2 historias para la primera entrega. Luego de ver el avance en la segunda iteración sentimos que fue una decisión acertada, porque en la medida que hemos avanzado hay nuevos temas por implementar como las optimizaciones por ejemplo y si hubiésemos entregado avanzado en más historias seguramente el re-trabajo habría sido mayor.
+En este sprint se evidencia el esfuerzo del equipo donde a pesar de que la velocidad del equipo estimada para los tres (3) sprint fue de 13 PHU en esta oportunidad se logro cumplir con 18 PHU de usuarios, donde también hubo un extra esfuerzo en aplicación de estrategias de pruebas y documentación así como la curva de aprendizaje que esto implica. Asimismo, como estrategia el equipo esta vez se dividió el esfuerzo entre cada miembro del equipo donde cada uno donde pudiera colaborar lo hacia y esto permitió que se lograra culminar con las historias.
