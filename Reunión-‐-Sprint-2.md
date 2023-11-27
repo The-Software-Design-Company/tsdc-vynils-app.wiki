@@ -1,0 +1,1 @@
+En el siguiente enlace podrás encontrar la retrospectiva de estrella de mar del Sprint 2 generado por el equipo con los respectivos acuerdos de equipo: [Retrospectiva Sprint 2 (Miro)](https://miro.com/app/board/uXjVNLuaCLo=/?share_link_id=759307404139).
