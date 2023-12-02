@@ -37,8 +37,8 @@
 # 4. Sprint 3
 * ## [Velocidad sprint 2](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Velocidad-sprint-2)
 * ## [Reuniones Sprint 3](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Reuniones-%E2%80%90-Sprint-3)
-* ## [Arquitectura](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Estrategia-de-pruebas-semana-8)
-* ## [Estrategia de pruebas](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Estrategia-de-pruebas-%E2%80%90-Semana-6)
+* ## [Arquitectura](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Sprint-3-Arquitectura)
+* ## [Estrategia de pruebas](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Estrategia-de-pruebas-semana-8)
 * ## [Micro-optimizaciones](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Micro%E2%80%90Optimizaciones-performance-y-accesibilidad)
 * ## [Perfilamiento](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Perfilamiento-de-historias-de-usuario-Sprint-3)
 * ## [Pruebas de reconocimiento](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Pruebas-de-reconocimiento)
