@@ -38,3 +38,6 @@
 * ## [Velocidad sprint 2](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Velocidad-sprint-2)
 * ## [Reuniones Sprint 3](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Reuniones-%E2%80%90-Sprint-3)
 * ## [Arquitectura](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Sprint-3-Arquitectura)
+* ## [Perfilamiento](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Perfilamiento-de-historias-de-usuario-Sprint-3)
+
+
