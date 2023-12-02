@@ -22,3 +22,10 @@ La mayoria de cambios requieren un refactor a nivel de imputs de la pantalla y s
 
 <img width="481" alt="image" src="https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/124724620/9d4ca4b7-7ea3-4f38-92e0-a268ee7e762e">
 
+* Pantalla de Artistas
+
+Se logro reducir a 3 suggestions!
+
+![image](https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/124724620/5deaf0f2-ef29-4eed-b6a4-0a126368d348)
+
+
