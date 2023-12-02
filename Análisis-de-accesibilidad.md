@@ -28,4 +28,11 @@ Se logro reducir a 3 suggestions!
 
 <img width="358" alt="image" src="https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/124724620/a9f9f85c-8ef1-45f2-9c13-e249c6a8e4ec">
 
+* Pantalla detalle de artistas
+
+Se logro reducir a 5 suggestions!
+
+Abordar los restantes requeriría de un refactor de todo el componente
+
+<img width="380" alt="image" src="https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/124724620/8d2418ff-7a58-4e60-94f0-e742b268fd20">
 
