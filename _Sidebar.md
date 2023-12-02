@@ -42,5 +42,5 @@
 * ## [Micro-optimizaciones](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Micro%E2%80%90Optimizaciones-performance-y-accesibilidad)
 * ## [Perfilamiento](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Perfilamiento-de-historias-de-usuario-Sprint-3)
 * ## [Pruebas de reconocimiento](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Pruebas-de-reconocimiento)
-* ## [Análisis de accesibilidad](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Pruebas-de-reconocimiento)
+* ## [Análisis de accesibilidad](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/An%C3%A1lisis-de-accesibilidad)
 
