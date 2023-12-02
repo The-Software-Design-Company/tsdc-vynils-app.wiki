@@ -26,6 +26,6 @@ La mayoria de cambios requieren un refactor a nivel de imputs de la pantalla y s
 
 Se logro reducir a 3 suggestions!
 
-![image](https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/124724620/5deaf0f2-ef29-4eed-b6a4-0a126368d348)
+<img width="358" alt="image" src="https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/124724620/a9f9f85c-8ef1-45f2-9c13-e249c6a8e4ec">
 
 
