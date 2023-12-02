@@ -38,7 +38,11 @@ Abordar los restantes requeriría de un refactor de todo el componente
 
 * Pantalla de Coleccionistas
 
-Se generan 3 suggestions!
+Se generan 4 suggestions!
+
+<img width="481" alt="image" src="https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/124724620/9947e0c5-7555-4740-bd67-d2bcd25a0725">
+
+Se logro reducir a 3 suggestions!
 
 <img width="336" alt="image" src="https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/124724620/b2e8ee23-a5b1-47b4-8777-1794774a95cb">
 
