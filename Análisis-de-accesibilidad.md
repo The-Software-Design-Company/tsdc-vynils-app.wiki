@@ -36,3 +36,9 @@ Abordar los restantes requeriría de un refactor de todo el componente
 
 <img width="380" alt="image" src="https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/124724620/8d2418ff-7a58-4e60-94f0-e742b268fd20">
 
+* Pantalla de Coleccionistas
+
+Se generan 3 suggestions!
+
+<img width="336" alt="image" src="https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/124724620/b2e8ee23-a5b1-47b4-8777-1794774a95cb">
+
