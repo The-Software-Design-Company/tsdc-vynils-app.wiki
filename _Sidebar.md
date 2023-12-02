@@ -40,5 +40,5 @@
 * ## [Arquitectura](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Sprint-3-Arquitectura)
 * ## [Micro-optimizaciones](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Micro%E2%80%90Optimizaciones-performance-y-accesibilidad)
 * ## [Perfilamiento](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Perfilamiento-de-historias-de-usuario-Sprint-3)
-
+* ## [Pruebas de reconocimiento](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Pruebas-de-reconocimiento)
 
