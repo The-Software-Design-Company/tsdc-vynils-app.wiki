@@ -1,4 +1,4 @@
-# Perfilamiento de historias de usuario Sprint 2
+# Perfilamiento de historias de usuario Sprint 3
 
 ## Dispositivo Huawei Y9 Prime 2019
 
