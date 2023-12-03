@@ -33,4 +33,4 @@ Las pruebas se completaron con éxito y sin errores
 ![image](https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/48004607/f6f26ab4-7264-46d4-9048-38ef8d1732fc)
 
 
-
+Se pudo evidenciar que luego de realizar las pruebas Robo se pudo detectar defectos que no se habían detectado con las pruebas funcionales.
