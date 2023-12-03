@@ -20,17 +20,29 @@
 
 
 
-## Dispositivo Samsung galaxi a035m
+## Dispositivo Samsung galaxy a035m
 
 
 ### Comportamiento nuevo álbum
 
+![crear-album-1](https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/10298615/1d320af1-a62d-426c-99ad-cb898aeb2111)
+
+![crear-album-2](https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/10298615/d3ea510e-7237-435b-b2c5-59e25f6c7dfd)
+
+![crear-album-3](https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/10298615/7aa43db3-7b87-4cee-8c09-47c76dc18d3a)
+
 
 ### Comportamiento asociar tracks a un álbum
 
+![detalle-colleccionista-1](https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/10298615/6bbb9cdd-7473-4664-9ae8-5894de04b30d)
+
+![detalle-coleccionista-2](https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/10298615/865cda46-80b2-43e3-9318-116dfd52ec8c)
 
 ### Comportamiento detalle de coleccionista
 
+![asociar-track-a-album-1](https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/10298615/c1734b23-4a17-40b3-9ab8-72c54a9e32fb)
+
+![asociar-track-a-album-2](https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/10298615/8f66a0d6-54ef-418b-8a90-a7978bef9e3e)
 
 ## Samsung SM-A105M
 
@@ -52,5 +64,6 @@
 ### Comportamiento detalle de coleccionista
 ![image](https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/48004607/8b06f626-9807-4291-bf6e-7f37c2f84b45)
 ![image](https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/48004607/433ab599-d077-4210-8bdd-7f8050fc7854)
+
 
 
