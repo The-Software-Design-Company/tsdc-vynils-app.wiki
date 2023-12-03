@@ -1,3 +1,9 @@
+### Optimizaciones y ANR's
+
+* Se implementó corrutinas en todos los casos de consumo de apis
+* Se implementó caché en el escenario de detalle de álbumes
+* Se corrigió el ANR detectado cuando el servidor no responde o no se tiene internet.
+
 ### Micro-Optimizaciones performance
 
 Durante el sprint se realizaron micro-optimizaciones frente a los siguientes tipos de warnings:
