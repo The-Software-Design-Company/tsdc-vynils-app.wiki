@@ -12,11 +12,8 @@
 
 ### Vista funcional
 
-![Component Diagram1](https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/48004607/32aa0350-dbc4-4ac7-bb83-10ed1e654e82)
+![image](https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/48004607/73e379cc-eddf-45d3-96be-eda0c91e0fcb)
 
-
-
-![image](https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/123474270/b021838d-1873-4a39-b9a9-e49b42d2ebfe)
 
 
 ### Modelo de clases
