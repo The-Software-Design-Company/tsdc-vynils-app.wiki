@@ -23,11 +23,6 @@ Luego de las micro-optimizaciones obtuvimos:
 Durante el sprint se realizaron micro-optimizaciones frente a los siguientes tipos de warnings:
 
 
-Antes de realizar las micro-optimizaciones teníamos:
-
-<img width="563" alt="image" src="https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/124724620/325fe1ca-ebf8-498a-a859-83f659697855">
-
-
 
 Luego de las micro-optimizaciones obtuvimos:
 
