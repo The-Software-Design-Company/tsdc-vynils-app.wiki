@@ -27,4 +27,10 @@ y en la nueva ejecución se obtuvo este resultado:
 
 ![image](https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/48004607/379d931d-198e-483e-b868-cec6b563676a)
 
+Las pruebas se completaron con éxito y sin errores
+![image](https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/48004607/593b7aad-4bf7-4870-ae6e-6f93eea9d5be)
+![image](https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/48004607/097f15b7-13ab-4237-993c-c87d1a853484)
+![image](https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/48004607/f6f26ab4-7264-46d4-9048-38ef8d1732fc)
+
+
 
