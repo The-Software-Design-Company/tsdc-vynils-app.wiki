@@ -4,7 +4,11 @@ Durante el sprint se realizaron micro-optimizaciones frente a los siguientes tip
 
 
 Antes de realizar las micro-optimizaciones teníamos:
+
 <img width="558" alt="image" src="https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/124724620/29cb36a7-2742-46e0-bcbd-2c41b2e7b4ab">
+
+
+<img width="631" alt="image" src="https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/124724620/5ea2324d-c03c-4adf-8f7d-b62a93618df7">
 
 
 
