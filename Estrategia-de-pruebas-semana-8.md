@@ -1,1 +1,1 @@
-En el siguiente documento podrás encontrar la Estrategia de Pruebas actualizada para la Semana 8: [Clic aquí]()
+En el siguiente documento podrás encontrar la Estrategia de Pruebas actualizada para la Semana 8: [Clic aquí](https://uniandes-my.sharepoint.com/:w:/r/personal/ma_tovarb12_uniandes_edu_co/Documents/Ciclo%204/M%C3%B3viles/Semana%208/estrategia-pruebas-sprint3.docx?d=w590b7c88e511472da49fd10aa28eb37c&csf=1&web=1&e=5H1JVn)
