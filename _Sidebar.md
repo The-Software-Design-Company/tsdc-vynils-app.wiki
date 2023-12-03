@@ -35,6 +35,7 @@
 
 ***
 # 4. Sprint 3
+* [Entrega final (Release)](https://github.com/The-Software-Design-Company/tsdc-vynils-app/releases/tag/7.0.0)
 * ## [Velocidad sprint 2](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Velocidad-sprint-2)
 * ## [Reuniones Sprint 3](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Reuniones-%E2%80%90-Sprint-3)
 * ## [Arquitectura](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki/Sprint-3-Arquitectura)
