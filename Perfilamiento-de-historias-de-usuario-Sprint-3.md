@@ -10,10 +10,13 @@
 
 
 ### Comportamiento asociar tracks a un álbum
+![image](https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/48004607/387c42cd-423c-4250-9dae-ea111f1c7416)
+![image](https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/48004607/40cdaad3-25d6-45ce-8e6f-bed9c9d0faf7)
 
 
 ### Comportamiento detalle de coleccionista
 
+![image](https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/48004607/1c81a987-fc2e-4efb-8888-58c5fdfdffd5)
 
 
 
