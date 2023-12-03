@@ -19,9 +19,12 @@ y los siguientes warnings
 ![image](https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/48004607/ec0b4516-ce7e-4324-9d74-d54443e2d8ef)
 
 
-una vez con el reporte de ejecución se realizaron los ajustes a:
-*
+Una vez con el reporte de ejecución se realizaron los ajustes a:
+* AlbumTrackForm para que el botón de llevar atras funcione correctamente, con eso se supera el error.
 
 
 y en la nueva ejecución se obtuvo este resultado:
+
+![image](https://github.com/The-Software-Design-Company/tsdc-vynils-app/assets/48004607/379d931d-198e-483e-b868-cec6b563676a)
+
 
