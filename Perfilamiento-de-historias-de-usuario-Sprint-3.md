@@ -32,7 +32,7 @@
 ### Comportamiento detalle de coleccionista
 
 
-## Dispositivo 3
+## Xiaomi mi 11 lite
 
 
 ### Comportamiento nuevo álbum
